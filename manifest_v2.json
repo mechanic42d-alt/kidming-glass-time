@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979859386844",
+    "restype": "watchface",
+    "name": "玻璃时间",
+    "description": "### 玩法\n- 倾斜手环，玻璃数字中的液面会随重力转动。\n- 双击屏幕进入调色。晃动手环可渐变换色，在屏幕上缓慢上下滑动可无级微调色相。\n- **退出调色**：再双击一次，表盘保存当前颜色并恢复系统手势，然后可长按更换表盘。熄屏显示灰色时分。\n\n### How to play\n- Tilt the band to move the liquid inside the glass digits.\n- Double-tap to enter color mode. Shake the band to cycle colors, or swipe up or down slowly to fine-tune the hue.\n- **Exit color mode:** Double-tap again to save the current color and restore system gestures. Then touch and hold to switch watch faces. The always-on display shows the time in gray.\n\n### 售后支持 / Support\n任何体验问题以及意见都可以联系我。安装或使用遇到问题时，欢迎私信 Kidming，附上手环完整型号和问题截图，我会帮你排查。\n\nPlease message Kidming with any issues or feedback. For installation or usage problems, include your exact band model and a screenshot so I can help.",
+    "preview": [
+      "media/玻璃时间-01-倾斜液面-动态演示.webp",
+      "media/玻璃时间-02-摇晃换色-动态演示.webp",
+      "media/玻璃时间-03-滑动调色-动态演示.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.9.0",
+      "file_name": "downloads/玻璃时间.bin",
+      "versionCode": 2304
+    },
+    "xmb10nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/玻璃时间.bin",
+      "versionCode": 2304
+    },
+    "xmb11": {
+      "version": "0.9.0",
+      "file_name": "downloads/玻璃时间.bin",
+      "versionCode": 2304
+    },
+    "xmb11nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/玻璃时间.bin",
+      "versionCode": 2304
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
